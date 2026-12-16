@@ -58,18 +58,3 @@ Testing includes:
   Ensuring service cards adjust correctly.
   Checking for unwanted horizontal scrolling.
   Verifying that website content fits within the viewport.
-
-# Learning Outcomes
-Through this project, I learned:
-
-How to create responsive layouts using CSS Media Queries.
-
-How to make navigation menus mobile-friendly.
-
-How to use CSS Flexbox and Grid.
-
-How to adjust typography and spacing for different devices.
-
-How to test responsive websites using Chrome DevTools.
-
-

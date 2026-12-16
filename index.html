@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webify - Modern Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <nav class="navbar">
+
+        <div class="logo">🕊️Bird's Nest</div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+
+        <button class="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="navigation">
+            ☰
+        </button>
+    </nav>
+    
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>
+                Building Dreams,
+                <span>Creating Homes.</span>
+            </h1>
+
+            <p>
+                At Bird's Nest, we turn your dream of owning
+                a perfect home into reality. From innovative
+                designs to quality construction, we build
+                spaces that bring comfort and happiness.
+            </p>
+
+            <a href="#services" class="cta-button">
+                Explore Our Services
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+
+        <h2>About Bird's Nest</h2>
+
+        <p>
+            At Birds Nest, we believe that a home is more
+            than just a building; it is a place where dreams
+            grow and memories are created.
+            We specialize in designing and constructing
+            beautiful, durable and modern homes that match
+            our customer's lifestyles and needs.
+        </p>
+
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services" id="services">
+
+        <h2>Our Construction Services</h2>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <h3>Home Design</h3>
+                <p>
+                    We create beautiful and functional home
+                    designs that match your vision and lifestyle.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3>House Construction</h3>
+                <p>
+                    We provide reliable construction services
+                    using quality materials and skilled workers.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3>Renovation Services</h3>
+                <p>
+                    We transform existing spaces into beautiful
+                    and comfortable modern homes.
+                </p>
+            </div>
+
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer id="contact">
+
+    <div class="social-links">
+
+        <a href="https://www.facebook.com/"
+            target="_blank" rel="noopener noreferrer">Facebook</a>
+
+        <a href="https://www.instagram.com/"
+            target="_blank" rel="noopener noreferrer">Instagram</a>
+
+        <a href="https://www.linkedin.com/"
+            target="_blank" rel="noopener noreferrer">LinkedIn</a>
+
+    </div>
+
+    <p>© 2026 Bird's Nest. All Rights Reserved.</p>
+
+    </footer>
+
+    <!-- Mobile Navigation Script -->
+    <script>
+        const menuButton = document.querySelector(".menu-toggle");
+        const navLinks = document.querySelector(".nav-links");
+
+        menuButton.addEventListener("click", function () {
+            const isOpen = navLinks.classList.toggle("active");
+
+            menuButton.setAttribute("aria-expanded", isOpen);
+            menuButton.setAttribute(
+                "aria-label",
+                isOpen ? "Close navigation menu" : "Open navigation menu"
+            );
+            menuButton.textContent = isOpen ? "✕" : "☰";
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</body>
+</html>
